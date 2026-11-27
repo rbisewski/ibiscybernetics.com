@@ -258,3 +258,118 @@ hr {
     color: rgb(148,192,215);
     text-decoration: none;
 }
+
+/* ---------- Small screens ---------- */
+@media screen and (max-width: 1150px) {
+    .subtitle_font {
+        font-size: 28px;
+    }
+
+    .margin_right_120 {
+        margin-right: 0px !important;
+    }
+
+    #top_title_bar {
+        height: auto;
+    }
+
+    #top_title_bar_centre {
+        padding: 10px;
+        width: auto;
+    }
+
+    #top_title_bar_centre ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #top_title_bar_centre li {
+        float: none;
+    }
+
+    #top_title_bar_centre li:first-child {
+        text-align: center;
+        width: 100%;
+    }
+
+    #top_title_bar_centre img.top_title_bar_logo {
+        height: auto;
+        margin: 0px;
+        max-width: 480px;
+        width: 100%;
+    }
+
+    #top_title_bar_centre a.top_title_bar_link {
+        font-size: 22px;
+        line-height: 40px;
+        margin: 0px 10px;
+    }
+
+    #sky2space_img {
+        height: 360px;
+        max-height: 360px;
+        min-height: 360px;
+    }
+
+    #sky2space_img #space_shuttle {
+        top: 166px;
+    }
+
+    #sky2space_img #sky2space_centrefold {
+        width: auto;
+    }
+
+    #main_ibis_content {
+        text-align: left;
+    }
+
+    #main_ibis_content_centrefold {
+        padding: 0px 16px;
+        width: auto;
+    }
+
+    #business_solutions {
+        padding: 0px;
+    }
+
+    .biz_content,
+    #projects_content {
+        height: auto;
+        overflow: hidden;
+    }
+
+    .biz_content .biz_list,
+    #projects_content #projects_list {
+        float: none;
+        padding: 10px 0px;
+        width: auto;
+    }
+
+    .biz_content .biz_img,
+    #projects_content #projects_img {
+        float: none;
+        padding: 0px 0px 10px 0px;
+        text-align: center;
+        width: auto;
+    }
+
+    #bottom_menu_bar {
+        height: auto;
+    }
+
+    #bottom_menu_bar_centre {
+        padding: 10px;
+        width: auto;
+    }
+
+    #bottom_menu_bar_centre li {
+        float: none;
+        text-align: center;
+    }
+
+    #bottom_menu_bar .bottom_menu_bar_link {
+        font-size: 20px;
+        line-height: 36px;
+    }
+}

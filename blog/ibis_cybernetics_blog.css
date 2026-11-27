@@ -37,15 +37,29 @@ pre {
     font-family: monospace;
     font-size: 14px;
     padding: 10px;
+    overflow-x: auto;
+}
+
+p.grey_monospace,
+p.grey_monospace_code {
+    overflow-wrap: anywhere;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
 }
 
 .centre_content {
+    box-sizing: border-box;
     margin: 0 auto 0 auto;
-    width: 700px;
+    max-width: 700px;
+    overflow-wrap: break-word;
+    padding: 0 12px;
 }
 
 .simple_table {
-    display: inline-table;
-    width: 700px;
+    display: table;
+    width: 100%;
     text-align: left;
 }

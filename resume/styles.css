@@ -197,10 +197,13 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
 
 /* ---------- Small screens ---------- */
 @media screen and (max-width: 760px) {
-  body { padding: 0; }
-  .resume { border-radius: 0; }
+  body { padding: 0 0 4.5rem; background: #fff; }
+  .resume { border-radius: 0; box-shadow: none; }
   .masthead, .layout { grid-template-columns: 1fr; }
+  .masthead { align-items: start; }
   .masthead, .primary, .secondary { padding: 1.5rem 1.25rem; }
+  .contact { grid-template-columns: auto 1fr; }
+  .contact a { overflow-wrap: anywhere; }
   .secondary { border-left: 0; border-top: 1px solid var(--rule); }
   .toolbar { top: auto; bottom: 1rem; }
 }
