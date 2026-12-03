@@ -1,421 +1,418 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
-    <!-- Ibis Cybernetics Website Version 2.1.1 -->
+    <!-- Ibis Cybernetics Website Version 3.1.0 -->
 
-    <!-- Head begins here -->
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="description" content="Ibis Cybernetics Corporation" />
+        <meta name="description" content="Ibis Cybernetics Corporation - improving business processes through open source software engineering since 2016." />
         <meta name="keywords" content="software,c,php,artwork,pixel art,robotics,cybernetics" />
         <meta name="robots" content="index,follow" />
         <meta name="author" content="Robert Bisewski" />
+        <meta name="theme-color" content="#ffffff" />
 
-        <!-- css -->
-        <link rel="stylesheet" href="ibis_cybernetics.css">
+        <!-- apply a saved theme before first paint; light is the default -->
+        <script>
+            try {
+                var savedTheme = localStorage.getItem('ibis-theme');
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    document.documentElement.dataset.theme = savedTheme;
+                }
+            } catch (e) {}
+        </script>
 
-        <!-- favicon -->
+        <link rel="preload" href="font/eight_bit.ttf" as="font" type="font/ttf" crossorigin />
+        <link rel="stylesheet" href="ibis_cybernetics.css" />
         <link href="ibis.ico" rel="shortcut icon" type="image/x-icon" />
 
-        <!-- assign a title to this page -->
         <title>Ibis Cybernetics Corporation</title>
     </head>
 
-    <!-- Body begins here -->
     <body id="Top">
 
-        <!-- blue gradient title bar -->
-        <div id="top_title_bar">
+        <a class="skip_link" href="#Welcome">Skip to content</a>
 
-            <!-- centring element that contains links -->
-            <div id="top_title_bar_centre">
+        <!-- sticky navigation bar -->
+        <header class="site_header">
+            <div class="site_header_inner">
+                <a class="site_logo" href="#Top" aria-label="Ibis Cybernetics - back to top">
+                    <img class="only_light" src="img/ibis_logo_dark.png"
+                         alt="Ibis Cybernetics Corporation"
+                         width="648" height="94" />
+                    <img class="only_dark" src="img/ibis_logo_transparent.png"
+                         alt="Ibis Cybernetics Corporation"
+                         width="648" height="94" />
+                </a>
 
-                <!-- container for links -->
-                <ul>
-                    <!-- ibis mini-logo -->
-                    <li>
-                        <img class="top_title_bar_logo" 
-                             alt="Ibis Cybernetics Corporation"
-                             src="img/ibis_logo_r2.png" />
-                    </li>
+                <div class="header_tools">
+                    <nav class="site_nav" aria-label="Main">
+                        <ul>
+                            <li><a href="#Welcome">Welcome</a></li>
+                            <li><a href="blog/index.html">Blog</a></li>
+                            <li><a href="#OpenSource">Open Source</a></li>
+                            <li><a href="#OldProjects">Old Projects</a></li>
+                            <li><a href="retrosite/index.html">Retrosite</a></li>
+                            <li><a href="resume/index.html">Resume</a></li>
+                            <li><a class="nav_cta" href="#Contact">Contact Us</a></li>
+                        </ul>
+                    </nav>
 
-                    <!-- home link -->
-                    <li><a class="top_title_bar_link" href="#Welcome">Welcome</a></li>
-
-                    <!-- software link -->
-                    <li><a class="top_title_bar_link" href="blog/index.html">Blog</a></li>
-
-                    <!-- software link -->
-                    <li>
-                        <a class="top_title_bar_link" href="#OpenSource">
-                            Open Source
-                        </a>
-                    </li>
-
-                    <!-- projects link -->
-                    <li><a class="top_title_bar_link" href="#OldProjects">Old Projects</a></li>
-
-                    <!-- retrosite link -->
-                    <li><a class="top_title_bar_link" href="retrosite/index.html">Retrosite</a></li>
-
-                    <!-- resume -->
-                    <li><a class="top_title_bar_link" href="resume/index.html">Resume</a></li>
-
-                    <!-- contact us link -->
-                    <li><a class="top_title_bar_link" href="#Contact" />Contact Us</a></li>
-                </ul>
-            </div>
-
-        </div>
-
-        <!-- big sky-to-space picture, covers whole screen at 1920x1080 -->
-        <div id="sky2space_img_main_page">
-
-            <!-- sky2space image object -->
-            <div id="sky2space_img">
-                <div id="sky2space_centrefold">
-                    <img id="space_shuttle"
-                         alt="Yes, that's a spaceshuttle :P"
-                         src="img/shuttle_r2.png" />
+                    <!-- shown by the script at the bottom of the page -->
+                    <button class="pixel_btn theme_toggle" type="button" hidden>
+                        <img class="only_light" src="img/icon_moon.png" alt="" width="9" height="9" />
+                        <img class="only_dark" src="img/icon_sun.png" alt="" width="9" height="9" />
+                    </button>
                 </div>
             </div>
+        </header>
 
-            <div id="launchpad_ground">
+        <!-- pixel art sky-to-space launch scene -->
+        <section class="hero" aria-labelledby="hero_title">
+            <div class="hero_sky" aria-hidden="true">
+                <div class="stars stars_far"></div>
+                <div class="stars stars_near"></div>
+                <div class="stars stars_near stars_near_alt"></div>
+                <span class="shooting_star only_dark"></span>
+                <img class="sprite cloud cloud_1 only_light" src="img/cloud_a.png" alt="" width="48" height="18" />
+                <img class="sprite cloud cloud_2 only_light" src="img/cloud_b.png" alt="" width="32" height="14" />
+                <img class="sprite cloud cloud_3 only_light" src="img/cloud_b.png" alt="" width="32" height="14" />
+                <img class="sprite satellite" src="img/satellite.png" alt="" width="52" height="24" />
+                <img class="sprite moon only_dark" src="img/moon.png" alt="" width="20" height="20" />
+                <img class="sprite sun only_light" src="img/sun.png" alt="" width="28" height="28" />
+                <img class="sprite planet" src="img/planet_ringed.png" alt="" width="64" height="64" />
             </div>
 
-            <!-- image fade-out gradient -->
-            <div id="main_img_fade_out_gradient"></div>
-        </div>
-
-        <!--
-             main content section; gonna show home, software, publications,
-             and information about how to contact us
-        -->
-        <div id="main_ibis_content">
-            <div id="main_ibis_content_centrefold">
-
-                <!--
-                     ############################
-                     Welcome Section Begins Here
-                     ############################
-                -->
-                <div id="Welcome" class="subtitle_font">
-                    Intelligent Business Cybernetics
+            <div class="hero_content">
+                <p class="eyebrow">Est. 2016 // North America</p>
+                <h1 id="hero_title">Intelligent Business Cybernetics</h1>
+                <p class="hero_lede">
+                    Improving business processes through open source software
+                    engineering, one pixel at a time.
+                </p>
+                <div class="hero_actions">
+                    <a class="pixel_btn" href="#OpenSource">Explore Projects</a>
+                    <a class="pixel_btn pixel_btn_ghost" href="blog/index.html">Read the Blog</a>
                 </div>
+            </div>
 
-                <div>
-                    <p>
-                        A North American software company since 2016, Ibis
-                        Cybernetics was founded with the objective of improving
-                        business processes through open source software
-                        engineering. Consider some of our current offerings or
-                        possibly contributing to our projects.
-                    </p>
+            <div class="hero_land" aria-hidden="true">
+                <div class="hills"></div>
+                <div class="launch_pad">
+                    <img class="sprite shuttle"
+                         src="img/shuttle_r3.png"
+                         alt="" width="62" height="98" />
+                    <span class="beacon"></span>
                 </div>
+                <div class="ground"></div>
+            </div>
+        </section>
 
-                <hr>
+        <main>
 
-                <!--
-                     ######################################
-                     Business Solutions Section Begins Here
-                     ######################################
-                -->
-                <div id="OpenSource" class="subtitle_font">
-                    Open Software and Business Solutions
+            <!-- Welcome -->
+            <section id="Welcome" class="section">
+                <div class="container about">
+                    <div class="about_text">
+                        <p class="section_tag">01 // Welcome</p>
+                        <h2>Mission Brief</h2>
+                        <p>
+                            A North American software company since 2016, Ibis
+                            Cybernetics was founded with the objective of improving
+                            business processes through open source software
+                            engineering. Consider some of our current offerings or
+                            possibly contributing to our projects.
+                        </p>
+                    </div>
+
+                    <ul class="stats">
+                        <li class="pixel_panel">
+                            <span class="stat_value">2016</span>
+                            <span class="stat_label">Year founded</span>
+                        </li>
+                        <li class="pixel_panel">
+                            <span class="stat_value">7</span>
+                            <span class="stat_label">Featured open source projects</span>
+                        </li>
+                        <li class="pixel_panel">
+                            <span class="stat_value">5+</span>
+                            <span class="stat_label">Historical partners in the industry</span>
+                        </li>
+                    </ul>
                 </div>
+            </section>
 
-                <div id="business_solutions">
-                    <p>Currently we offer the following open source 
-                    solutions...</p>
-                    <br>
+            <!-- Open source / business solutions -->
+            <section id="OpenSource" class="section">
+                <div class="container">
+                    <p class="section_tag">02 // Open Source</p>
+                    <h2>Open Software and Business Solutions</h2>
+                    <p class="section_intro">Currently we offer the following open source solutions...</p>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                PIXEL SOLAR SYSTEM
-                            </p>
-                            <ul>
-                                <li>Written in JavaScript using Svelte</li>
+                    <h3 class="group_title">Play in your browser</h3>
+                    <div class="project_grid project_grid_3">
+
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_pixel_solar_system.png"
+                                     alt="Screenshot of the Pixel Solar System"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <span class="badge badge_live">Live</span>
+                                    <h3>Pixel Solar System</h3>
+                                    <p class="tech">JavaScript / Svelte</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
                                 <li>Contains the complete solar system with the 500 largest objects and their orbits</li>
                                 <li>Utilizes the latest University of Maryland and JPL datasets</li>
-                                <li>Click <a href="https://pixel-solar-system.ibiscybernetics.com">here</a> to see it in action</li>
-                                <li>Code is available on 
-                                    <a href="https://github.com/rbisewski/pixel-solar-system"
-                                     title="This will take you to our GitHub page.">here</a>
-                                </li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_pixel_solar_system"
-                                 alt="Screenshot of the Pixel Solar System"
-                                 src="img/biz_pixel_solar_system.png" />
-                        </div>
-                    </div>
-                    <br>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small" href="https://pixel-solar-system.ibiscybernetics.com">Launch</a>
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/pixel-solar-system"
+                                   title="This will take you to our GitHub page.">Source</a>
+                            </div>
+                        </article>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                DUNGEON VIBES
-                            </p>
-                            <ul>
-                                <li>Written in JavaScript using Svelte</li>
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_dungeon_vibes.png"
+                                     alt="Screenshot of Dungeon Vibes"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <span class="badge badge_live">Live</span>
+                                    <h3>Dungeon Vibes</h3>
+                                    <p class="tech">JavaScript / Svelte</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
                                 <li>Fully playable rogue-like dungeon explorer in the browser</li>
                                 <li>Features multiple classes and a variety of levels</li>
-                                <li>Play the full game by clicking <a href="https://dungeon-vibes.ibiscybernetics.com">here</a></li>
-                                <li>Code can be found 
-                                    <a href="https://github.com/rbisewski/dungeon-vibes"
-                                     title="This will take you to our GitHub page.">here</a>
-                                </li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_dungeon_vibes"
-                                 alt="Screenshot of the Dungeon Vibes"
-                                 src="img/biz_dungeon_vibes.png" />
-                        </div>
-                    </div>
-                    <br>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small" href="https://dungeon-vibes.ibiscybernetics.com">Play</a>
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/dungeon-vibes"
+                                   title="This will take you to our GitHub page.">Source</a>
+                            </div>
+                        </article>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                INTO THE WOODS
-                            </p>
-                            <ul>
-                                <li>Written in JavaScript using Three.js</li>
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_into_the_woods.png"
+                                     alt="Screenshot of Into the Woods"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <span class="badge badge_live">Live</span>
+                                    <h3>Into the Woods</h3>
+                                    <p class="tech">JavaScript / Three.js</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
                                 <li>Relaxing simulation in a retro pixel artwork sunny forest</li>
                                 <li>Walk around and gather herbs and plants</li>
-                                <li>Experience the game by going <a href="https://into-the-woods.ibiscybernetics.com">here</a></li>
-                                <li>Full source code can be obtained
-                                    <a href="https://github.com/rbisewski/into-the-woods"
-                                     title="This will take you to our GitHub page.">here</a>
-                                </li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_into_the_woods"
-                                 alt="Screenshot of the Into the Woods"
-                                 src="img/biz_into_the_woods.png" />
-                        </div>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small" href="https://into-the-woods.ibiscybernetics.com">Play</a>
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/into-the-woods"
+                                   title="This will take you to our GitHub page.">Source</a>
+                            </div>
+                        </article>
                     </div>
-                    <br>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                RESERVATION GAP RULE CALCULATOR:
-                            </p>
-                            <ul>
-                                <li>Written in Java 8</li>
-                                <li>Takes hotel or campsite reservation data in
-                                JSON format</li>
+                    <h3 class="group_title">Business and systems tools</h3>
+                    <div class="project_grid project_grid_2">
+
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_reservation_calc.png"
+                                     alt="Screenshot of the Reservation Gap Rule Calculator"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <h3>Reservation Gap Rule Calculator</h3>
+                                    <p class="tech">Java 8</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
+                                <li>Takes hotel or campsite reservation data in JSON format</li>
                                 <li>RESTful API for remote requests</li>
-                                <li>Simple commandline interface for dealing with
-                                local database requests</li>
-                                <li>Download it or fork it 
-                                    <a href="https://github.com/rbisewski/campsite_reservation_gap_finder"
-                                     title="This will take you to our GitHub page.">here</a>
-                                </li>
+                                <li>Simple commandline interface for dealing with local database requests</li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_reservation"
-                                 alt="Screenshot of the Reservation Gap Rule
-                                 Calculator"
-                                 src="img/biz_reservation_calc.png" />
-                        </div>
-                    </div>
-                    <br>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/campsite_reservation_gap_finder"
+                                   title="This will take you to our GitHub page.">Download or Fork</a>
+                            </div>
+                        </article>
 
-
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                HTML/EMAIL INVOICE GENERATOR:
-                            </p>
-                            <ul>
-                                <li>Written in Python v3.6</li>
-                                <li>Takes order or product data and converts it an
-                                invoice</li>
-                                <li>Simple commandline interface which generates
-                                straight to HTML</li>
-                                <li>Interface allows for sending invoices to
-                                customers via email</li>
-                                <li>Source code for this can be found 
-                                    <a href="https://github.com/rbisewski/pyhtml-invoice"
-                                       title="This will take you to our GitHub page.">here</a>
-                                </li>
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_pyhtml_invoice.png"
+                                     alt="Screenshot of the Python HTML Invoice Generator"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <h3>HTML/Email Invoice Generator</h3>
+                                    <p class="tech">Python 3.6</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
+                                <li>Takes order or product data and converts it to an invoice</li>
+                                <li>Simple commandline interface which generates straight to HTML</li>
+                                <li>Interface allows for sending invoices to customers via email</li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_pyhtml"
-                                 alt="Screenshot of the Python HTML Invoice
-                                 Generator"
-                                 src="img/biz_pyhtml_invoice.png" />
-                        </div>
-                    </div>
-                    <br>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/pyhtml-invoice"
+                                   title="This will take you to our GitHub page.">Source</a>
+                            </div>
+                        </article>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                WEBKIT2 INTERNET BROWSER:
-                            </p>
-                            <ul>
-                                <li>Written in C99 and uses GTK</li>
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_sighte_browser.png"
+                                     alt="Screenshot of the Sighte Web Browser"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <h3>WebKit2 Internet Browser</h3>
+                                    <p class="tech">C99 / GTK</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
                                 <li>High performance and low memory web browser</li>
                                 <li>Uses the WebKit2 engine and javascript handler</li>
                                 <li>Compatible with both x86 and ARM devices</li>
-                                <li>Get it 
-                                    <a href="https://github.com/rbisewski/sighte"
-                                       title="This will take you to our GitHub page.">here</a>
-                                </li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_sighte"
-                                 alt="Screenshot of the Sighte Web Browser"
-                                 src="img/biz_sighte_browser.png" />
-                        </div>
-                    </div>
-                    <br>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/sighte"
+                                   title="This will take you to our GitHub page.">Get It</a>
+                            </div>
+                        </article>
 
-                    <div class="biz_content">
-                        <div class="biz_list">
-                            <p>
-                                TEMPERATURE SENSOR HANDLER:
-                            </p>
-                            <ul>
-                                <li>Written in golang</li>
+                        <article class="project pixel_panel">
+                            <div class="project_head">
+                                <img class="thumb" src="img/biz_tempchk.png"
+                                     alt="Screenshot of the Temperature Sensor Handler"
+                                     width="144" height="144" loading="lazy" />
+                                <div>
+                                    <h3>Temperature Sensor Handler</h3>
+                                    <p class="tech">Go</p>
+                                </div>
+                            </div>
+                            <ul class="project_points">
                                 <li>Obtains info via low level Linux kernel ABI</li>
-                                <li>Accessed via commandline interface,
-                                which means no UI is needed</li>
-                                <li>Compatible with any device that can run the
-                                Linux kernel</li>
-                                <li> Feel free to download it 
-                                    <a href="https://github.com/rbisewski/tempchk"
-                                       title="This will take you to our GitHub page.">here</a>
-                                </li>
+                                <li>Accessed via commandline interface, which means no UI is needed</li>
+                                <li>Compatible with any device that can run the Linux kernel</li>
                             </ul>
-                        </div>
-                        <div class="biz_img">
-                            <img id="biz_img_tempchk"
-                                 alt="Screenshot of the Temperature Sensor
-                                 Handler"
-                                 src="img/biz_tempchk.png" />
-                        </div>
+                            <div class="project_links">
+                                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="https://github.com/rbisewski/tempchk"
+                                   title="This will take you to our GitHub page.">Download</a>
+                            </div>
+                        </article>
+
                     </div>
                 </div>
+            </section>
 
-                <hr>
+            <!-- Old projects -->
+            <section id="OldProjects" class="section">
+                <div class="container">
+                    <p class="section_tag">03 // Archive</p>
+                    <h2>Old Projects</h2>
 
-                <!--
-                     ############################
-                     Projects Section Begins Here
-                     ############################
-                -->
-                <div id="OldProjects" class="subtitle_font">
-                    Old Projects
-                </div>
+                    <div class="archive pixel_panel">
+                        <div class="archive_text">
+                            <p>
+                                Ibis Cybernetics is an active contributor to the open
+                                source community, you can find our code repo
+                                <a href="https://github.com/rbisewski"
+                                   title="Head over to GitHub and download it!">here</a>.
+                                There are a growing number of interesting projects,
+                                which include:
+                            </p>
+                            <ul class="archive_list">
+                                <li><strong>Ledctl</strong>, a nifty method of using the Linux
+                                kernel to control LEDs</li>
+                                <li><strong>Lclusterd</strong>, a mini-K8s that uses runc to create
+                                libcontainerd instances</li>
+                                <li><strong>Rubymsg</strong>, a reddit-like messages board written
+                                entirely in Ruby-on-Rails</li>
+                                <li><strong>Golang-Roguelike</strong>, a small game that can serve
+                                as an example of how to build ncurses UIs in golang</li>
+                            </ul>
+                            <p>
+                                You can find more details of any new projects on our
+                                <a href="http://twitter.com/ibiscybernetics">twitter page</a>.
+                            </p>
+                        </div>
 
-                <div id="projects_content">
-                    <div id="projects_list">
-                        <p>
-                          Ibis Cybernetics is an active contributor to the open 
-                          source community, you can find our code repo
-                          <a href="https://github.com/rbisewski"
-                             title="Head over to GitHub and download
-                             it!">here</a>.<br>There are a growing number
-                             of interesting projects, which include:
-                        </p>
-                        <ul>
-                            <li>Ledctl, a nifty method of using the Linux
-                            kernel to control LEDs</li>
-                            <li>Lclusterd, a mini-K8s that uses runc to create
-                            libcontainerd instances</li>
-                            <li>Rubymsg, a reddit-like messages board written
-                            entirely in Ruby-on-Rails</li>
-                            <li>Golang-Roguelike, a small game that can serve
-                            as an example of how to build ncurses UIs in
-                            golang</li>
-                        </ul>
-                        <p>
-                          You can find more details of any new projects on our twitter page.
-                        </p>
-                    </div>
-
-                    <div id="projects_img">
-                        <img id="projects_img_rogue"
+                        <img class="thumb archive_img" src="img/golang_roguelike.gif"
                              alt="Screenshot of the golang roguelike"
-                             src="img/golang_roguelike.gif" />
+                             width="144" height="144" loading="lazy" />
                     </div>
                 </div>
+            </section>
 
-                <div>
+            <!-- Contact -->
+            <section id="Contact" class="section">
+                <div class="container">
+                    <p class="section_tag">04 // Contact</p>
+                    <h2>Contact Us</h2>
+
+                    <div class="contact_grid">
+                        <a class="contact_card pixel_panel"
+                           href="mailto:contact@ibiscybernetics.com"
+                           title="Our email address is --> contact@ibiscybernetics.com">
+                            <span class="contact_label">Email</span>
+                            <span class="contact_value">contact@ibiscybernetics.com</span>
+                            <span class="contact_note">For more information about our services</span>
+                        </a>
+
+                        <a class="contact_card pixel_panel"
+                           href="http://twitter.com/ibiscybernetics"
+                           title="Click to see our latest news!">
+                            <span class="contact_label">Twitter</span>
+                            <span class="contact_value">@ibiscybernetics</span>
+                            <span class="contact_note">Follow us for our latest news</span>
+                        </a>
+                    </div>
                 </div>
+            </section>
 
-                <hr>
+        </main>
 
-                <!--
-                     ##############################
-                     Contact Us Section Begins Here
-                     ##############################
-                -->
-                <div id="Contact" class="subtitle_font">
-                    Contact Us
-                </div>
-
-                <div>
-                    <p>
-                      Follow us on Twitter:
-                      <a href="http://twitter.com/ibiscybernetics" 
-                         title="Click to see our latest news!">
-                         @ibiscybernetics
-                      </a>
-                    </p>
-
-                    <p>
-                      For more information about our services, feel free
-                      to email us at:
-                      <a href="mailto:contact@ibiscybernetics.com"
-                         title="Our email address is --> contact@ibiscybernetics.com">
-                         contact@ibiscybernetics.com
-                      </a>
-                    </p>
-                </div>
-
-                <br>
-
-            <!-- end of div "main_ibis_content_centrefold" -->
+        <footer class="site_footer">
+            <div class="footer_ground" aria-hidden="true"></div>
+            <div class="container footer_inner">
+                <p>(C) Ibis Cybernetics Corporation - All Rights Reserved</p>
+                <a class="pixel_btn pixel_btn_small pixel_btn_ghost" href="#Top">Back To Top</a>
             </div>
+        </footer>
 
-        <!-- end of div "main_ibis_content_centrefold" -->
-        </div>
+        <!-- light/dark theme toggle -->
+        <script>
+            (function () {
+                var root = document.documentElement;
+                var button = document.querySelector('.theme_toggle');
+                var themeColor = document.querySelector('meta[name="theme-color"]');
 
-        <!-- fade-in for the grey gradient used for the bottom menu -->
-        <div id="bottom_menu_fade_in_gradient">
-        </div>
+                function apply(theme) {
+                    var dark = theme === 'dark';
+                    var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+                    root.dataset.theme = theme;
+                    button.setAttribute('aria-label', label);
+                    button.title = label;
+                    themeColor.content = dark ? '#05071a' : '#ffffff';
+                }
 
-        <!-- grey gradient for bottom menu -->
-        <div id="bottom_menu_bar">
+                apply(root.dataset.theme === 'dark' ? 'dark' : 'light');
+                button.hidden = false;
 
-            <!-- centring element that contains links -->
-            <div id="bottom_menu_bar_centre">
-
-                <!-- container for links -->
-                <ul>
-                    <!-- copyright info link -->
-                    <li class="bottom_menu_bar_link margin_right_120">
-                        (C) Ibis Cybernetics Corporation - All Rights Reserved
-                    </li>
- 
-                    <!-- back-to-top link -->
-                    <li><a class="bottom_menu_bar_link" href="#Top">Back To Top</a></li>
-                </ul>
-            </div>
-        </div>
+                button.addEventListener('click', function () {
+                    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+                    apply(next);
+                    try {
+                        localStorage.setItem('ibis-theme', next);
+                    } catch (e) {}
+                });
+            })();
+        </script>
     </body>
 
 </html>
