@@ -736,10 +736,6 @@ main {
     margin-top: 64px;
 }
 
-.project_grid_3 {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-}
-
 .project_grid_2 {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
 }
